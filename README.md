@@ -1,4 +1,4 @@
-# Interview AI - YouTube Tutorial Project
+# Interview AI 
 
 An AI-powered interview preparation system built with React + Vite (Frontend) and Express.js (Backend).
 
